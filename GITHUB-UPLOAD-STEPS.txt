@@ -1,0 +1,7 @@
+Upload-ready folder:
+outputs/github-upload
+
+Zip file:
+outputs/sir-nelson-website-github-upload.zip
+
+The environment used by Codex does not currently have git or GitHub CLI installed, so upload must be completed in GitHub, GitHub Desktop, or another Git-enabled tool.
